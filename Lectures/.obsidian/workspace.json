@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "cc586d6fba094269",
+        "id": "21c333559e147820",
         "type": "tabs",
         "children": [
           {
-            "id": "c056f90ae34422a5",
+            "id": "df62160761771ece",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "06_Graphs.canvas",
+                "file": "07_Organic.canvas",
                 "viewState": {
-                  "x": -4543.113514234575,
-                  "y": 5009.97856128589,
-                  "zoom": -3.3999999999999995
+                  "x": -4292.520137916097,
+                  "y": 725.0550938194388,
+                  "zoom": 0.39999999999999947
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "06_Graphs"
+              "title": "07_Organic"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 377.5,
-    "collapsed": true
+    "width": 377.5
   },
   "right": {
     "id": "8484026a4a3786e4",
@@ -175,8 +174,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c056f90ae34422a5",
+  "active": "df62160761771ece",
   "lastOpenFiles": [
+    "Images/Organic/Tools/Morphogenesis.png",
+    "07_Organic.canvas",
+    "Images/Organic/Examples/Fabrication.png",
+    "Images/Organic/Examples/Arhitecture3.png",
+    "Images/Organic/Examples/Arhitecture2.png",
+    "Images/Organic/Examples/Arhitecture1.png",
+    "06_Graphs.canvas",
+    "05_Fuzzy.canvas",
+    "file:/home/lovro/Workspace/FER/Predavanja/ProcMod/ProceduralModelingLectures/Projects/FER/Private/Ledic/procedural-post-apocalyptic/milestone-1/README.md",
+    "file:/home/lovro/Workspace/FER/Predavanja/ProcMod/Tmp/Info.md",
+    "file:/home/lovro/Workspace/FER/Predavanja/ProcMod/ProceduralModelingLectures/Projects/FER/Private/Domovic/WFC-Procedural-Generation/README.md",
+    "file:/home/lovro/Workspace/FER/Predavanja/ProcMod/ProceduralModelingLectures/Projects/FER/Private/Mraz/ProceduralGenerationProjectFer/ProceduralGenerationProjectFer_PatrickMraz_m1.md",
     "Examples/Graphs/PointCloudGraph/backup/PointCloudGraph_bak23.hipnc",
     "Examples/Graphs/PointCloudGraph/backup/PointCloudGraph_bak22.hipnc",
     "Examples/Graphs/PointCloudGraph/backup/PointCloudGraph_bak21.hipnc",
@@ -187,21 +198,12 @@
     "Examples/Graphs/MeshGraph/backup/MeshGraph_bak90.hipnc",
     "Examples/Graphs/MeshGraph/backup/MeshGraph_bak89.hipnc",
     "Examples/Graphs/MeshGraph/backup/MeshGraph_bak88.hipnc",
-    "Examples/Graphs/MeshGraph/backup/MeshGraph_bak87.hipnc",
     "Images/Graphs/Motivation/GraphsFromTerrain.png",
     "Images/Graphs/Techniques/GraphFromTessellation2_3.png",
     "Images/Graphs/Techniques/GraphFromTessellation2_2.png",
     "Images/Graphs/Techniques/GraphFromTessellation2_1.png",
     "Images/Graphs/Techniques/GraphsFromMeshSaphes2.png",
-    "Images/Graphs/Techniques/GraphsFromMeshSaphes1.png",
-    "Images/Graphs/Techniques/MeshShapes2.png",
-    "Images/Graphs/Techniques/MeshShapes1.png",
-    "Images/Graphs/Techniques/GraphsFromMeshShapes5.png",
-    "Images/Graphs/Techniques/GraphsFromMeshShapes4.png",
     "09_Material.canvas",
-    "06_Graphs.canvas",
-    "05_Fuzzy.canvas",
-    "07_Organic.canvas",
     "file:/home/lovro/Workspace/FER/Predavanja/ProcMod/ProceduralModelingLectures/README.md",
     "12_Dynamics1.canvas",
     "11_Bioinspiration.canvas",
