@@ -1,0 +1,43 @@
+// Interpretation: for given coordinate, how many iterations the formula needs to go to inf.
+function int mandel(float x0; float y0; float z0; int imax)
+{
+    float x = x0;
+    float y = y0; 
+    float z = z0;
+    float xnew, ynew, znew;
+    int i;
+    int n = ch("n");
+    float r, theta, phi;
+    
+    for (i = 0; i < imax; i++)
+    {
+        r = sqrt(x*x + y*y + z*z);
+        theta = atan2(sqrt(x*x + y*y), z);
+        phi = atan2(y,x);
+        
+        xnew = pow(r, n) * sin(theta * n) * cos(phi * n) + x0;
+        ynew = pow(r, n) * sin(theta * n) * sin(phi * n) + y0;
+        znew = pow(r,n) * cos(theta * n) + z0;
+        
+        if (xnew * xnew + ynew * ynew + znew * znew > 8)
+        {
+            return(i);
+        }
+        x = xnew;
+        y = ynew;
+        z = znew;
+    }
+    return(imax);
+}
+
+int max_iter = 16;
+
+int mandel_val = mandel(v@P.x, v@P.y, v@P.z, max_iter);
+if (mandel_val < max_iter)
+{
+    f@density = 0;
+}
+else
+{
+    f@density = 1;
+}

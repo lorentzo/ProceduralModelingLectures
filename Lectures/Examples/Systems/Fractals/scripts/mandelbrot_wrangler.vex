@@ -1,0 +1,36 @@
+// Interpretation: for given coordinate, how many iterations the formula needs to go to inf.
+function int mandel(float x0; float y0; float z0; int imax)
+{
+    float x = x0;
+    float y = y0; 
+    float z = z0;
+    float xnew;
+    float ynew;
+    float znew;
+    int i;
+    
+    for (i = 0; i < imax; i++)
+    {
+        xnew = x * x - y * y + x0;
+        ynew = 2 * x * y + y0;
+        if (xnew * xnew + ynew * ynew > 8)
+        {
+            return(i);
+        }
+        x = xnew;
+        y = ynew;
+    }
+    return(imax);
+}
+
+int max_iter = 16;
+
+int mandel_val = mandel(v@P.x, v@P.y, v@P.z, max_iter);
+if (mandel_val < max_iter)
+{
+    v@Cd = set(1, 1, 1);
+}
+else
+{
+    v@Cd = set(0, 0, 0);
+}
