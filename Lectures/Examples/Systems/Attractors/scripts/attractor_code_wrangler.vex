@@ -1,0 +1,29 @@
+
+// Prepare parameters.
+float alpha = chf("alpha");
+float beta = chf("beta");
+float delta = chf("delta");
+float epsilon = chf("epsilon");
+float rho = chf("rho");
+float zeta = chf("zeta");
+float dt = chf("dt");
+
+// Prepare variables.
+float x = @P.x; // @P is existing attr of current point
+float y = @P.y;
+float z = @P.z;
+
+// Delta movement.
+float dx = alpha * (y - x) + delta * x * z;
+float dy = rho * x + zeta * y - x * z;
+float dz = beta * z + x * y - epsilon * x * x;
+
+// Compute new position by adding delta movement in delta time to current point.
+vector new_position = @P + set(dx, dy, dz) * dt; // set() creates vector from given values
+
+// Create new point.
+int new_point_id = addpoint(0, new_position); // addpoint() creates new point in geometry
+
+// Remove group "last" from current point and add it to new one.
+setpointgroup(0, "last", @ptnum, 0); // setpointgroup() sets group flag for points, @ptnum is id of current point
+setpointgroup(0, "last", new_point_id, 1);
