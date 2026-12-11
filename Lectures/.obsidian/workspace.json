@@ -15,9 +15,9 @@
               "state": {
                 "file": "08_Systems.canvas",
                 "viewState": {
-                  "x": -3902.6234016781273,
-                  "y": 1695.471917988088,
-                  "zoom": -3.1739423619758074
+                  "x": 6419.313880840295,
+                  "y": 2043.9571850969594,
+                  "zoom": -2.1999999999999997
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 377.5
+    "width": 377.5,
+    "collapsed": true
   },
   "right": {
     "id": "8484026a4a3786e4",
@@ -176,6 +177,17 @@
   },
   "active": "df62160761771ece",
   "lastOpenFiles": [
+    "Examples/Systems/Attractors/backup/Attractors_bak8.hipnc",
+    "Examples/Systems/Fractals/backup/Fractals_bak135.hipnc",
+    "Examples/Systems/Fractals/backup/Fractals_bak134.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak122.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak121.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak120.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak119.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak118.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak117.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak116.hipnc",
+    "Examples/Systems/FractalLoop/backup/FractalLoop_bak115.hipnc",
     "Images/Systems/LectureExamples/6/VolumeField.png",
     "Images/Systems/LectureExamples/6/Screenshot From 2026-12-10 18-58-31.png",
     "Images/Systems/LectureExamples/6/VolumeGrowth6.png",
@@ -184,19 +196,8 @@
     "Images/Systems/LectureExamples/6/VolumeGrowth3.png",
     "Images/Systems/LectureExamples/6/VolumeGrowth2.png",
     "Images/Systems/LectureExamples/6/VolumeGrowth1.png",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak20.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak19.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak18.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak17.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak16.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak15.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak14.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak13.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak12.hipnc",
-    "Examples/Systems/DifferentialGrowth/backup/DifferentialGrowth_bak11.hipnc",
     "Images/Systems/LectureExamples/6/LineGrowth5.png",
     "Images/Systems/LectureExamples/6/LineGrowth4.png",
-    "Images/Systems/LectureExamples/6/LineGrowth3.png",
     "05_Fuzzy.canvas",
     "07_Organic.canvas",
     "08_Systems.canvas",
