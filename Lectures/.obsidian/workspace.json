@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "21c333559e147820",
+        "id": "2c7a65f5b204d93c",
         "type": "tabs",
         "children": [
           {
-            "id": "df62160761771ece",
+            "id": "19ea09ef1f80b606",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
-                "file": "08_Systems.canvas",
+                "file": "09_Material.canvas",
                 "viewState": {
-                  "x": 6419.313880840295,
-                  "y": 2043.9571850969594,
-                  "zoom": -2.1999999999999997
+                  "x": -8202.841664196494,
+                  "y": 42.496006273806785,
+                  "zoom": -0.19999999999999984
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "08_Systems"
+              "title": "09_Material"
             }
           }
         ]
@@ -175,35 +175,35 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "df62160761771ece",
+  "active": "19ea09ef1f80b606",
   "lastOpenFiles": [
-    "Examples/Systems/Attractors/backup/Attractors_bak8.hipnc",
-    "Examples/Systems/Fractals/backup/Fractals_bak135.hipnc",
-    "Examples/Systems/Fractals/backup/Fractals_bak134.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak122.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak121.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak120.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak119.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak118.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak117.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak116.hipnc",
-    "Examples/Systems/FractalLoop/backup/FractalLoop_bak115.hipnc",
-    "Images/Systems/LectureExamples/6/VolumeField.png",
-    "Images/Systems/LectureExamples/6/Screenshot From 2026-12-10 18-58-31.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth6.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth5.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth4.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth3.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth2.png",
-    "Images/Systems/LectureExamples/6/VolumeGrowth1.png",
-    "Images/Systems/LectureExamples/6/LineGrowth5.png",
-    "Images/Systems/LectureExamples/6/LineGrowth4.png",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak7.hipnc",
+    "Images/Material/LectureExamples/4/GeoDetails_11.png",
+    "Images/Material/LectureExamples/4/GeoDetails_12.png",
+    "Images/Material/LectureExamples/4/GeoDetails_13.png",
+    "Images/Material/LectureExamples/4/Screenshot From 2026-12-18 12-30-30.png",
+    "Images/Material/LectureExamples/4/Screenshot From 2026-12-18 12-30-15.png",
+    "Images/Material/LectureExamples/4/Screenshot From 2026-12-18 12-29-38.png",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak6.hipnc",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak5.hipnc",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak4.hipnc",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak3.hipnc",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak2.hipnc",
+    "Examples/Material/GeometricalDetails/backup/GeometricalDetails_bak1.hipnc",
+    "Examples/Material/HoudiniVolumeMaterial/backup/VolumeMaterial_bak81.hipnc",
+    "Images/Material/LectureExamples/3/VolumeMat_5.png",
+    "Images/Material/LectureExamples/3/VolumeMat_4.png",
+    "Images/Material/LectureExamples/3/VolumeMat_3.png",
+    "Images/Material/LectureExamples/3/VolumeMat_2.png",
+    "Examples/Material/HoudiniVolumeMaterial/backup/VolumeMaterial_bak80.hipnc",
+    "Examples/Material/HoudiniSurfaceMaterial/backup/SurfaceMaterial_bak301.hipnc",
+    "Examples/Material/HoudiniSurfaceMaterial/backup/SurfaceMaterial_bak300.hipnc",
+    "09_Material.canvas",
+    "08_Systems.canvas",
     "05_Fuzzy.canvas",
     "07_Organic.canvas",
-    "08_Systems.canvas",
     "11_Bioinspiration.canvas",
     "10_Tessellation.canvas",
-    "09_Material.canvas",
     "06_Graphs.canvas",
     "13_Dynamics2.canvas",
     "12_Dynamics1.canvas",
